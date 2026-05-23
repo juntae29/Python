@@ -1,0 +1,233 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{33a6c6f0-f8e7-416e-b422-11aa892b7a2e}</ProjectGuid>
+    <ProjectHome />
+    <StartupFile>main.py</StartupFile>
+    <SearchPath />
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <ProjectTypeGuids>{888888a0-9f3d-457c-b088-3a5042f75d52}</ProjectTypeGuids>
+    <LaunchProvider>Standard Python launcher</LaunchProvider>
+    <InterpreterId>Global|PythonCore|3.4-32</InterpreterId>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Debug'" />
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'" />
+  <PropertyGroup>
+    <VisualStudioVersion Condition=" '$(VisualStudioVersion)' == '' ">10.0</VisualStudioVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="apiclient\channel.py" />
+    <Compile Include="apiclient\discovery.py" />
+    <Compile Include="apiclient\errors.py" />
+    <Compile Include="apiclient\http.py" />
+    <Compile Include="apiclient\mimeparse.py" />
+    <Compile Include="apiclient\model.py" />
+    <Compile Include="apiclient\sample_tools.py" />
+    <Compile Include="apiclient\schema.py" />
+    <Compile Include="apiclient\uritemplate\api.py" />
+    <Compile Include="apiclient\uritemplate\template.py" />
+    <Compile Include="apiclient\uritemplate\variable.py" />
+    <Compile Include="apiclient\uritemplate\__init__.py" />
+    <Compile Include="apiclient\__init__.py" />
+    <Compile Include="authupload.py" />
+    <Compile Include="baseau.py" />
+    <Compile Include="facebookads\api.py" />
+    <Compile Include="facebookads\bootstrap.py" />
+    <Compile Include="facebookads\exceptions.py" />
+    <Compile Include="facebookads\mixins.py" />
+    <Compile Include="facebookads\objects.py" />
+    <Compile Include="facebookads\session.py" />
+    <Compile Include="facebookads\specs.py" />
+    <Compile Include="facebookads\test\docs.py" />
+    <Compile Include="facebookads\test\docs_utils.py" />
+    <Compile Include="facebookads\test\integration.py" />
+    <Compile Include="facebookads\test\unit.py" />
+    <Compile Include="facebookads\test\__init__.py" />
+    <Compile Include="facebookads\utils\six.py" />
+    <Compile Include="facebookads\utils\urls.py" />
+    <Compile Include="facebookads\utils\version.py" />
+    <Compile Include="facebookads\utils\__init__.py" />
+    <Compile Include="facebookads\video_uploader.py" />
+    <Compile Include="facebookads\__init__.py" />
+    <Compile Include="facebookauth.py" />
+    <Compile Include="facebook\version.py" />
+    <Compile Include="facebook\__init__.py" />
+    <Compile Include="flickr.py" />
+    <Compile Include="flickrauth.py" />
+    <Compile Include="googleauth.py" />
+    <Compile Include="httplib2\certs.py" />
+    <Compile Include="httplib2\iri2uri.py" />
+    <Compile Include="httplib2\socks.py" />
+    <Compile Include="httplib2\__init__.py" />
+    <Compile Include="instagramauth.py" />
+    <Compile Include="instagram\bind.py" />
+    <Compile Include="instagram\client.py" />
+    <Compile Include="instagram\helper.py" />
+    <Compile Include="instagram\json_import.py" />
+    <Compile Include="instagram\models.py" />
+    <Compile Include="instagram\oauth2.py" />
+    <Compile Include="instagram\six.py" />
+    <Compile Include="instagram\subscriptions.py" />
+    <Compile Include="instagram\__init__.py" />
+    <Compile Include="main.py" />
+    <Compile Include="oauth2client\anyjson.py" />
+    <Compile Include="oauth2client\appengine.py" />
+    <Compile Include="oauth2client\client.py" />
+    <Compile Include="oauth2client\clientsecrets.py" />
+    <Compile Include="oauth2client\crypt.py" />
+    <Compile Include="oauth2client\django_orm.py" />
+    <Compile Include="oauth2client\file.py" />
+    <Compile Include="oauth2client\gce.py" />
+    <Compile Include="oauth2client\keyring_storage.py" />
+    <Compile Include="oauth2client\locked_file.py" />
+    <Compile Include="oauth2client\multistore_file.py" />
+    <Compile Include="oauth2client\old_run.py" />
+    <Compile Include="oauth2client\tools.py" />
+    <Compile Include="oauth2client\util.py" />
+    <Compile Include="oauth2client\xsrfutil.py" />
+    <Compile Include="oauth2client\__init__.py" />
+    <Compile Include="oauth2\_version.py" />
+    <Compile Include="oauth2\__init__.py" />
+    <Compile Include="requests\adapters.py" />
+    <Compile Include="requests\api.py" />
+    <Compile Include="requests\auth.py" />
+    <Compile Include="requests\certs.py" />
+    <Compile Include="requests\compat.py" />
+    <Compile Include="requests\cookies.py" />
+    <Compile Include="requests\exceptions.py" />
+    <Compile Include="requests\hooks.py" />
+    <Compile Include="requests\models.py" />
+    <Compile Include="requests\packages\chardet\big5freq.py" />
+    <Compile Include="requests\packages\chardet\big5prober.py" />
+    <Compile Include="requests\packages\chardet\chardetect.py" />
+    <Compile Include="requests\packages\chardet\chardistribution.py" />
+    <Compile Include="requests\packages\chardet\charsetgroupprober.py" />
+    <Compile Include="requests\packages\chardet\charsetprober.py" />
+    <Compile Include="requests\packages\chardet\codingstatemachine.py" />
+    <Compile Include="requests\packages\chardet\compat.py" />
+    <Compile Include="requests\packages\chardet\constants.py" />
+    <Compile Include="requests\packages\chardet\cp949prober.py" />
+    <Compile Include="requests\packages\chardet\escprober.py" />
+    <Compile Include="requests\packages\chardet\escsm.py" />
+    <Compile Include="requests\packages\chardet\eucjpprober.py" />
+    <Compile Include="requests\packages\chardet\euckrfreq.py" />
+    <Compile Include="requests\packages\chardet\euckrprober.py" />
+    <Compile Include="requests\packages\chardet\euctwfreq.py" />
+    <Compile Include="requests\packages\chardet\euctwprober.py" />
+    <Compile Include="requests\packages\chardet\gb2312freq.py" />
+    <Compile Include="requests\packages\chardet\gb2312prober.py" />
+    <Compile Include="requests\packages\chardet\hebrewprober.py" />
+    <Compile Include="requests\packages\chardet\jisfreq.py" />
+    <Compile Include="requests\packages\chardet\jpcntx.py" />
+    <Compile Include="requests\packages\chardet\langbulgarianmodel.py" />
+    <Compile Include="requests\packages\chardet\langcyrillicmodel.py" />
+    <Compile Include="requests\packages\chardet\langgreekmodel.py" />
+    <Compile Include="requests\packages\chardet\langhebrewmodel.py" />
+    <Compile Include="requests\packages\chardet\langhungarianmodel.py" />
+    <Compile Include="requests\packages\chardet\langthaimodel.py" />
+    <Compile Include="requests\packages\chardet\latin1prober.py" />
+    <Compile Include="requests\packages\chardet\mbcharsetprober.py" />
+    <Compile Include="requests\packages\chardet\mbcsgroupprober.py" />
+    <Compile Include="requests\packages\chardet\mbcssm.py" />
+    <Compile Include="requests\packages\chardet\sbcharsetprober.py" />
+    <Compile Include="requests\packages\chardet\sbcsgroupprober.py" />
+    <Compile Include="requests\packages\chardet\sjisprober.py" />
+    <Compile Include="requests\packages\chardet\universaldetector.py" />
+    <Compile Include="requests\packages\chardet\utf8prober.py" />
+    <Compile Include="requests\packages\chardet\__init__.py" />
+    <Compile Include="requests\packages\urllib3\connection.py" />
+    <Compile Include="requests\packages\urllib3\connectionpool.py" />
+    <Compile Include="requests\packages\urllib3\contrib\ntlmpool.py" />
+    <Compile Include="requests\packages\urllib3\contrib\pyopenssl.py" />
+    <Compile Include="requests\packages\urllib3\contrib\__init__.py" />
+    <Compile Include="requests\packages\urllib3\exceptions.py" />
+    <Compile Include="requests\packages\urllib3\fields.py" />
+    <Compile Include="requests\packages\urllib3\filepost.py" />
+    <Compile Include="requests\packages\urllib3\packages\ordered_dict.py" />
+    <Compile Include="requests\packages\urllib3\packages\six.py" />
+    <Compile Include="requests\packages\urllib3\packages\ssl_match_hostname\_implementation.py" />
+    <Compile Include="requests\packages\urllib3\packages\ssl_match_hostname\__init__.py" />
+    <Compile Include="requests\packages\urllib3\packages\__init__.py" />
+    <Compile Include="requests\packages\urllib3\poolmanager.py" />
+    <Compile Include="requests\packages\urllib3\request.py" />
+    <Compile Include="requests\packages\urllib3\response.py" />
+    <Compile Include="requests\packages\urllib3\util\connection.py" />
+    <Compile Include="requests\packages\urllib3\util\request.py" />
+    <Compile Include="requests\packages\urllib3\util\response.py" />
+    <Compile Include="requests\packages\urllib3\util\retry.py" />
+    <Compile Include="requests\packages\urllib3\util\ssl_.py" />
+    <Compile Include="requests\packages\urllib3\util\timeout.py" />
+    <Compile Include="requests\packages\urllib3\util\url.py" />
+    <Compile Include="requests\packages\urllib3\util\__init__.py" />
+    <Compile Include="requests\packages\urllib3\_collections.py" />
+    <Compile Include="requests\packages\urllib3\__init__.py" />
+    <Compile Include="requests\packages\__init__.py" />
+    <Compile Include="requests\sessions.py" />
+    <Compile Include="requests\status_codes.py" />
+    <Compile Include="requests\structures.py" />
+    <Compile Include="requests\utils.py" />
+    <Compile Include="requests\__init__.py" />
+    <Compile Include="uritemplate\__init__.py" />
+    <Compile Include="utilsEx.py" />
+    <Compile Include="vimeoauth.py" />
+    <Compile Include="vimeo\auth\authorization_code.py" />
+    <Compile Include="vimeo\auth\base.py" />
+    <Compile Include="vimeo\auth\client_credentials.py" />
+    <Compile Include="vimeo\auth\__init__.py" />
+    <Compile Include="vimeo\client.py" />
+    <Compile Include="vimeo\upload.py" />
+    <Compile Include="vimeo\__init__.py" />
+    <Compile Include="youtube_upload\auth\browser.py" />
+    <Compile Include="youtube_upload\auth\console.py" />
+    <Compile Include="youtube_upload\auth\webkit_gtk.py" />
+    <Compile Include="youtube_upload\auth\webkit_qt.py" />
+    <Compile Include="youtube_upload\auth\__init__.py" />
+    <Compile Include="youtube_upload\categories.py" />
+    <Compile Include="youtube_upload\lib.py" />
+    <Compile Include="youtube_upload\main.py" />
+    <Compile Include="youtube_upload\playlists.py" />
+    <Compile Include="youtube_upload\upload_video.py" />
+    <Compile Include="youtube_upload\__init__.py" />
+    <Compile Include="youtube_upload\__main__.py" />
+    <Compile Include="__init__.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="facebookads\test\misc\image.png" />
+    <Content Include="httplib2\cacerts.txt" />
+    <Content Include="httplib2\test\other_cacerts.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="apiclient" />
+    <Folder Include="apiclient\uritemplate" />
+    <Folder Include="facebook" />
+    <Folder Include="facebookads" />
+    <Folder Include="facebookads\test" />
+    <Folder Include="facebookads\test\misc" />
+    <Folder Include="facebookads\utils" />
+    <Folder Include="httplib2" />
+    <Folder Include="httplib2\test" />
+    <Folder Include="instagram" />
+    <Folder Include="oauth2" />
+    <Folder Include="oauth2client" />
+    <Folder Include="requests" />
+    <Folder Include="requests\packages" />
+    <Folder Include="requests\packages\chardet" />
+    <Folder Include="requests\packages\urllib3" />
+    <Folder Include="requests\packages\urllib3\contrib" />
+    <Folder Include="requests\packages\urllib3\packages" />
+    <Folder Include="requests\packages\urllib3\packages\ssl_match_hostname" />
+    <Folder Include="requests\packages\urllib3\util" />
+    <Folder Include="uritemplate" />
+    <Folder Include="vimeo" />
+    <Folder Include="vimeo\auth" />
+    <Folder Include="youtube_upload" />
+    <Folder Include="youtube_upload\auth" />
+  </ItemGroup>
+  <ItemGroup>
+    <InterpreterReference Include="Global|PythonCore|3.4-32" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+</Project>
